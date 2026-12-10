@@ -1,0 +1,19 @@
+# media-pdf-form-delivery-java
+
+> A Java service that flattens creator media PDF forms and archives the result.
+
+## What this repository proves
+
+User outcome: A focused Java workflow for flattening and archiving a media delivery form.
+Use case: creator delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: pdf.form.fill, storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/media/MediaDeliveryServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
